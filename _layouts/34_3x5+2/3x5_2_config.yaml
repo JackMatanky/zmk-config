@@ -17,11 +17,11 @@ draw_config:
   key_rx: 4
   key_ry: 4
 
-  # Number of layer columns in the output drawing. 
+  # Number of layer columns in the output drawing.
   # For example if this is set to 2, two layers will be shown side-by-side and layers will go right then down.
   n_columns: 1
 
-  # When set, visualize combos using separate mini-layout diagrams rather than drawing them on layers. 
+  # When set, visualize combos using separate mini-layout diagrams rather than drawing them on layers.
   # This sets the default behavior, which can be overridden by the draw_separate field of the ComboSpec.
   separate_combo_diagrams: false
 
@@ -35,7 +35,7 @@ draw_config:
   # Spacing between multi-line text in key labels in units of em.
   line_spacing: 1
 
-  # Padding from edge of a key representation 
+  # Padding from edge of a key representation
   # to top ("shifted") and bottom ("hold") legends.
   small_pad: 8
 
@@ -51,16 +51,15 @@ draw_config:
 
   # A mapping of certain field names to their values, characterizing key side drawing
   # key_side_pars:
-    # Position of internal key rectangle relative to the center of the key.
-    # rel_x: 0
-    # rel_y: 4
-    # Delta dimension between external key rectangle and internal key rectangle.
-    # rel_w: 12
-    # rel_y: 12
-    # Curvature of the rounded internal key rectangle.
-    # rx: 4
-    # ry: 4
-
+  # Position of internal key rectangle relative to the center of the key.
+  # rel_x: 0
+  # rel_y: 4
+  # Delta dimension between external key rectangle and internal key rectangle.
+  # rel_w: 12
+  # rel_y: 12
+  # Curvature of the rounded internal key rectangle.
+  # rx: 4
+  # ry: 4
 
   # Padding between keys
   inner_pad_w: 1.5
@@ -69,7 +68,7 @@ draw_config:
   # as it reads on the tin can, this comment is here for consistency
   append_colon_to_layer_header: false
 
-  # Shrink font size for legends wider than 
+  # Shrink font size for legends wider than
   # this many chars, set to 0 to disable.
   # Ideal value depends on the font size defined
   # in svg_style/svg_extra_style and width of the boxes.
@@ -87,7 +86,7 @@ draw_config:
     material: https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/{}/default/48px.svg
 
   # The CSS used for the SVG styling.
-  # This includes font settings, styling of key and combo rectangles and texts within them, along with some tweaks for external SVG glyphs. 
+  # This includes font settings, styling of key and combo rectangles and texts within them, along with some tweaks for external SVG glyphs.
   # ! Users are encouraged to not change the default value and use svg_extra_style to specify overrides instead.
   svg_style: |
     /* inherit to force styles through use tags */
@@ -673,9 +672,9 @@ parse_config:
       hold: $$mdi:bluetooth$$
 
     # Mouse Click
-    '&mkp LCLK': $$mdi:mouse-left-click$$
-    '&mkp RCLK': $$mdi:mouse-left-click$$
-    '&mkp MCLK': $$mdi:mouse-scroll-wheel$$
+    "&mkp LCLK": $$mdi:mouse-left-click$$
+    "&mkp RCLK": $$mdi:mouse-left-click$$
+    "&mkp MCLK": $$mdi:mouse-scroll-wheel$$
 
     # Mouse Movement
     "&mmv MOVE_UP":
@@ -706,7 +705,7 @@ parse_config:
       shifted: $$mdi:tire$$
 
     # Tap-dance
-    '&td_dc':
+    "&td_dc":
       tap: "."
       shifted: ":"
       hold: "..."
@@ -714,7 +713,7 @@ parse_config:
       tap: "."
       shifted: ":"
       hold: "..."
-    '&td_cs':
+    "&td_cs":
       tap: ","
       shifted: ";"
     "&td_hcs":

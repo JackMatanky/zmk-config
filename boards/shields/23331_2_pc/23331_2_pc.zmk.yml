@@ -4,12 +4,12 @@ name: SNAK 28_pc
 type: shield
 url: https://github.com/JackMatanky/kb_snak
 requires:
-    - pro_micro
+  - pro_micro
 exposes:
-    - i2c_oled
+  - i2c_oled
 features:
-    - keys
-    # - display
+  - keys
+  # - display
 siblings:
-    - 23331_2_pc_left
-    - 23331_2_pc_right
+  - 23331_2_pc_left
+  - 23331_2_pc_right

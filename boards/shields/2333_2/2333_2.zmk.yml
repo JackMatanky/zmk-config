@@ -3,7 +3,7 @@ id: 2333_2
 name: SNAK 26
 type: shield
 url: https://github.com/JackMatanky/kb_snak
-requires: 
+requires:
   - pro_micro
 exposes:
   - i2c_oled

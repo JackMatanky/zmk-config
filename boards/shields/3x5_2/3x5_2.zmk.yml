@@ -3,7 +3,7 @@ id: 3x5_2
 name: SNAK 3x5+2
 type: shield
 url: https://github.com/JackMatanky/kb_snak
-requires: 
+requires:
   - pro_micro
 exposes:
   - i2c_oled
